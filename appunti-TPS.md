@@ -62,3 +62,28 @@ Ciclo for(guardare file script.sh e nome.sh) Esempi:
 1)for nome [in Parole]; do ….; done (la graffa è una pura convenzione)
 
 2)For NOME in Bianchi Rossi Verdi do echo $nome //il dollaro è per dare il comando done
+
+Comando ifconfig
+
+mostra le informazioni di rete del computer
+
+comando ping "indirizzo IP"
+
+fa vedere i pacchetti dati inviati
+
+comando N(et)C(at)
+
+crea un collegamento client(serve ad "ascoltare" quanti client si vogliono collegare) e server per creare una comunicazioni tra 2 pc
+comando nc -l -p "indirizzo porta"
+
+per fare da stanza ad un utente, il comando "-l" manda in ascolto per una connessione in arrivo, -p per la porta(indirizza un pacchetto ad un altro tramite la ricerca del programma)
+comando sudo su apt install figlet
+
+installa il programma figlet per le figure
+comando figlet "qualsiasi cosa"
+
+crea una figura della parola inserita
+
+comando figlet ciao|nc IP port
+
+manda la figura designata della parola "ciao" se l'altro utente ha creato la stanza
