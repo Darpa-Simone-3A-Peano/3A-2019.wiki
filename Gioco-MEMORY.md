@@ -1,10 +1,14 @@
-# ARRAY: è una sequenza di oggetti dello stesso tipo;
+# ARRAY: 
+è una sequenza di oggetti dello stesso tipo;
 
-# OGGETTO: è una collezione di dati di diverso tipo;
+# OGGETTO: 
+è una collezione di dati di diverso tipo;
 
-# VARIABILE: è una tripla nome-valore-tipo la possiamo immaginare come un contenitore e si può definire materialmente come la cella di memoria
+# VARIABILE: 
+è una tripla nome-valore-tipo la possiamo immaginare come un contenitore e si può definire materialmente come la cella di memoria
 
-GIOCO MEMORY GAME Il codice si divide in due parti HTML e Java; nella parte HTML abbiamo la struttura della pagina (titolo, grandezze, il punteggio, il tavolo da gioco), nella parte Java script abbiamo il codice che fa funzionare il gioco.
+### GIOCO MEMORY GAME
+Il codice si divide in due parti HTML e Java; nella parte HTML abbiamo la struttura della pagina (titolo, grandezze, il punteggio, il tavolo da gioco), nella parte Java script abbiamo il codice che fa funzionare il gioco.
 
 L'EVENTO DOMContentLoaded si attiva quando il documento HTML iniziale è stato completamente caricato e analizzato;
 
